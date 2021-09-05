@@ -1,4 +1,4 @@
-[Home](https://github.com/AuroraSNS/aurora-back/wiki)
+[Home](https://github.com/AuroraSNS/Aurora-client/wiki)
 
 Team
 + [Meeting Log](https://github.com/AuroraSNS/Aurora-client/wiki/Meeting-Log)
